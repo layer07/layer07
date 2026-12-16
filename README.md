@@ -1,30 +1,9 @@
+## Magnus Leatti
 
-## Hiya!
+I write drivers, reverse engineer hardware and occasionally resurrect dead MMORPGs.
 
-### Welcome to my GitHub! I'm Magnus Leatti.
+**Maintainer** — [HWHash](https://www.nuget.org/packages/HWHash), [μBiT::EYE](https://ubit.kernelriot.com)  
+**Contributor** — Linux kernel (stmmac, Ethernet, x86/microcode)  
+**Interests** — Systems programming, SRE, reverse engineering, overclocking, MMORPG netcode
 
-I wrote → [HWHash](https://www.nuget.org/packages/HWHash) ← for high granularity hardware monitoring.
-*It looked like no one wanted to work with ```shared memory, pointers``` and ```structs``` but overclockers like myself, kinda needed it.*
-
-And then I built this thing → [μBiT::EYE](https://ubit.kernelriot.com) ← for **MicroBT** ASICs **observability**. 
-*Because apparently no one told MicroBT that 2020s UIs shouldn't look like Winamp skins, and I wanted to export my ASICs sensor data elsewhere, using Prometheus or InfluxDB.*
-
-I've also built: SRE/observability tools, some API Hooking guides (for detours.dll), and lots of MMORPG netcode.
-
-Background in Computer Science and Linguistics and I've worked as a L2 Support Agent, NLP/ML Consultant, DevOps/Project Manager and, of course, full stack developer, but I am, in essence, just a nerd.
-
-
-<!--
-**layer07/layer07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LKML](https://kernelriot.com/lkml) · [KERNELRIOT](https://kernelriot.com) · [Email](mailto:magnusleatti@kernelriot.com)
